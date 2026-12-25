@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.env*
+
+# Downloaded with tools/catalogue.py, so not stored in git.
+data/pdfs/

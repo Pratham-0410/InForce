@@ -1,0 +1,357 @@
+[
+  {
+    "id": "calendar-2026-09",
+    "exam": "nta-calendar",
+    "title": "Examination calendar up to March 2027",
+    "issued": "2026-09-16",
+    "uploaded": "2026-09-16",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260916195948.pdf",
+    "sha256": "0e54c6b33bff3fe7129b8b3c41816b7dcd9d1994ef7378ab9a84a00dcedd63dd",
+    "note": "Dates are marked tentative."
+  },
+  {
+    "id": "calendar-2026-10",
+    "exam": "nta-calendar",
+    "title": "Revised examination calendar",
+    "issued": "2026-10-26",
+    "uploaded": "2026-10-26",
+    "scanned": false,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261026114247.pdf",
+    "sha256": "89a51953ddb6467a7224d099d23d6ea6f1dd45a015a26c4bd4d431acf62d0c55",
+    "note": "No issue date is printed, so this is the upload date. The PDF never says which calendar it replaces. NITTT is missing, but nothing says it was cancelled."
+  },
+  {
+    "id": "scorecard-rules",
+    "exam": "duplicate-scorecard",
+    "title": "Procedure for a duplicate score card",
+    "issued": "2026-09-17",
+    "uploaded": "2026-09-17",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260917191931.pdf",
+    "sha256": "fc8b90ff3d3f330202017c5eb98c6bfa1d0863d049cfd52b63dc94832f4dbf25"
+  },
+  {
+    "id": "scorecard-corrigendum",
+    "exam": "duplicate-scorecard",
+    "title": "Corrigendum to the duplicate score card procedure",
+    "issued": "2026-11-02",
+    "uploaded": "2026-11-03",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261103113641.pdf",
+    "sha256": "d61ef11d7725f45d6d67c5f000aed10e6bc769d479ddb240bc838eedaebafc07",
+    "note": "Edits single paragraphs. Everything else stays valid."
+  },
+  {
+    "id": "ugc-net-apply",
+    "exam": "ugc-net-2026-12",
+    "title": "Applications open for UGC-NET December 2026",
+    "issued": "2026-10-08",
+    "uploaded": "2026-10-08",
+    "scanned": false,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261008212430.pdf",
+    "sha256": "529c3aa37d4af6b420fb1297c2f83b01659ba76246f6671607b669277c77d5fd"
+  },
+  {
+    "id": "ugc-net-extension",
+    "exam": "ugc-net-2026-12",
+    "title": "Last date to apply extended",
+    "issued": "2026-10-27",
+    "uploaded": "2026-10-27",
+    "scanned": false,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261027235155.pdf",
+    "sha256": "abf6b8a9cebd6653bb26cb70f5ffc742c76fe915d98ef3d83462727308abcbad",
+    "note": "Extends the no-late-fee date to the day the late-fee window was due to end. It does not say what happens to that window."
+  },
+  {
+    "id": "ugc-net-fee-extension",
+    "exam": "ugc-net-2026-12",
+    "title": "Last date to pay the fee extended",
+    "issued": "2026-11-01",
+    "uploaded": "2026-11-01",
+    "scanned": false,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261101103301.pdf",
+    "sha256": "5124f76a27644e210e49d71be51a100e6536d8addc76768b7a451c84c92e7ebd",
+    "note": "Only for people who had already submitted the form. The form deadline does not move."
+  },
+  {
+    "id": "ugc-net-schedule",
+    "exam": "ugc-net-2026-12",
+    "title": "Subject-wise schedule",
+    "issued": "2026-11-19",
+    "uploaded": "2026-11-19",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261119125453.pdf",
+    "sha256": "292160aa88c8d02be5d833fefb68ce3e25fcdb7295c155031e8f4122a03e40bc",
+    "note": "Repeats the exam dates from the October calendar."
+  },
+  {
+    "id": "csir-net-apply",
+    "exam": "csir-net-2026-12",
+    "title": "Applications open for Joint CSIR-UGC NET December 2026",
+    "issued": "2026-10-07",
+    "uploaded": "2026-10-08",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261008083141.pdf",
+    "sha256": "4702e08a0578a39edd25e1fcb966391c1c8f9ceedc541361d88121437c15ca5b"
+  },
+  {
+    "id": "csir-net-extension",
+    "exam": "csir-net-2026-12",
+    "title": "Last date to apply extended",
+    "issued": "2026-11-05",
+    "uploaded": "2026-11-05",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261105175642.pdf",
+    "sha256": "30c1394c520cae2fe6dc5bcede10e3c0ff18c07aa39783d9581841b104e6b7aa"
+  },
+  {
+    "id": "cmat-apply",
+    "exam": "cmat-2027",
+    "title": "Applications open for CMAT 2027",
+    "issued": "2026-11-23",
+    "uploaded": "2026-11-23",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261123210726.pdf",
+    "sha256": "3ec6edd387eb28fc32f89a95d6ad59f4a6febf95a4066beeac50a2f9856bd7a6",
+    "note": "Gives a different exam date from the October calendar without saying so."
+  },
+  {
+    "id": "cmat-extension",
+    "exam": "cmat-2027",
+    "title": "Last date to apply extended",
+    "issued": "2026-12-20",
+    "uploaded": "2026-12-20",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261220153030.pdf",
+    "sha256": "a2fb20b24df9480baa87c800329a502281594b9b445369961fdbcd5b04bd9b0e"
+  },
+  {
+    "id": "aissee-apply",
+    "exam": "aissee-2027",
+    "title": "Applications open for AISSEE 2027",
+    "issued": "2026-11-03",
+    "uploaded": "2026-11-03",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261103151121.PDF",
+    "sha256": "29164835baaa290b5dce66ebd70bfb43a6156e9a9189e68cb256e719e2f7275a"
+  },
+  {
+    "id": "aissee-extension",
+    "exam": "aissee-2027",
+    "title": "Registration dates extended",
+    "issued": "2026-12-02",
+    "uploaded": "2026-12-02",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261202190130.pdf",
+    "sha256": "40a85934ff03e9209b6039f12de195e103575c6ad25fe026b31abe7e96773192",
+    "note": "Does not mention the fee payment date."
+  },
+  {
+    "id": "niftee-2027-apply",
+    "exam": "niftee-2027",
+    "title": "Applications open for NIFTEE 2027",
+    "issued": "2026-10-16",
+    "uploaded": "2026-10-16",
+    "scanned": false,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261016183525.pdf",
+    "sha256": "564c8669b23f33cfe9a5b47871a35a8057771793d432d1c3fda6ad97336f271d"
+  },
+  {
+    "id": "niftee-2027-extension",
+    "exam": "niftee-2027",
+    "title": "Registration dates extended",
+    "issued": "2026-11-14",
+    "uploaded": "2026-11-14",
+    "scanned": false,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20261114165715.pdf",
+    "sha256": "bd5f2eaaf214a38d2da6af6fdb07dc2cf41c87008b01e22f0a2d2ad3038d62e5"
+  },
+  {
+    "id": "niftee-2026-apply",
+    "exam": "niftee-2026",
+    "title": "Applications open for NIFTEE 2026",
+    "issued": "2025-12-08",
+    "uploaded": "2025-12-08",
+    "scanned": false,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20251208225751.pdf",
+    "sha256": "fc3d3fae352cc8d1b98cff45af5107d7fe2b80979c77ce4a51d0c71c7e5be21c"
+  },
+  {
+    "id": "niftee-2026-cities",
+    "exam": "niftee-2026",
+    "title": "Two exam cities added",
+    "issued": "2025-12-23",
+    "uploaded": "2025-12-23",
+    "scanned": false,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20251223165907.pdf",
+    "sha256": "36d38cb26f09eae54b48da60e8f443399d246b337951033cdf3c964ff6542003"
+  },
+  {
+    "id": "niftee-2026-extension-1",
+    "exam": "niftee-2026",
+    "title": "Application dates extended",
+    "issued": "2025-12-30",
+    "uploaded": "2025-12-30",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20251230181617.pdf",
+    "sha256": "1cff00bfdac21810b7e501d91ca93369ff94bfd2d2f36286fa8b46dc27dae6bf"
+  },
+  {
+    "id": "niftee-2026-extension-2",
+    "exam": "niftee-2026",
+    "title": "Final extension of application dates",
+    "issued": "2026-01-09",
+    "uploaded": "2026-01-09",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260109113525.pdf",
+    "sha256": "96516aba3ba62351b6d0c4f692e1d87788b3d3ccc1fb5a7ac960b87048193d89",
+    "note": "Names the 8 December notice, not the 30 December one it actually replaces."
+  },
+  {
+    "id": "cuet-pg-apply",
+    "exam": "cuet-pg-2026",
+    "title": "Applications open for CUET (PG) 2026",
+    "issued": "2025-12-14",
+    "uploaded": "2025-12-14",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20251214103313.pdf",
+    "sha256": "0b40c02ae6bc7718aff9e7a0e06fc74515d0b46e48c56373a96d9459e2bbc243"
+  },
+  {
+    "id": "cuet-pg-extension-1",
+    "exam": "cuet-pg-2026",
+    "title": "Last date to apply extended",
+    "issued": "2026-01-14",
+    "uploaded": "2026-01-14",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260114093950.pdf",
+    "sha256": "bacc6e2637300032813d73ee1a0d5f364288d2c413feb506af20b217f9fbbbc8"
+  },
+  {
+    "id": "cuet-pg-extension-2",
+    "exam": "cuet-pg-2026",
+    "title": "Last date to apply extended again",
+    "issued": "2026-01-20",
+    "uploaded": "2026-01-20",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260120125858.PDF",
+    "sha256": "4e383527d87aac0a725bcf9d0e12895bb3e774260fd99170905ea41b93d5b1a1",
+    "note": "Has the same title as the first extension."
+  },
+  {
+    "id": "nchm-apply",
+    "exam": "nchm-jee-2026",
+    "title": "Applications open for NCHM JEE 2026",
+    "issued": "2025-12-26",
+    "uploaded": "2025-12-26",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20251226164653.pdf",
+    "sha256": "c4625c24d9e7af2e1563ac9fef914bef316396c2eea1aa247d4dd5f20528699b"
+  },
+  {
+    "id": "nchm-extension-1",
+    "exam": "nchm-jee-2026",
+    "title": "Last date to apply extended",
+    "issued": "2026-01-15",
+    "uploaded": "2026-01-15",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260115163131.pdf",
+    "sha256": "aaa8cb1769f8f295b57a3c3f3ec7d62d52580a6761f027fb9cb186ab6fe6a4ba",
+    "note": "Refers to a notice dated 25 December 2025, but the notice we found is dated 26 December."
+  },
+  {
+    "id": "nchm-extension-2",
+    "exam": "nchm-jee-2026",
+    "title": "Last date to apply extended again",
+    "issued": "2026-03-25",
+    "uploaded": "2026-03-25",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260325204921.pdf",
+    "sha256": "8deed0242d879cf19c536acc59a24b83a6410b1377ab716051d9cfd4b6999aa4"
+  },
+  {
+    "id": "nchm-extension-2-repost",
+    "exam": "nchm-jee-2026",
+    "title": "Second extension, uploaded again",
+    "issued": "2026-03-25",
+    "uploaded": "2026-03-30",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260330190904.pdf",
+    "sha256": "6642a4c88b519600a9d7aa7a9adea92834603d5043c8a719f889f7e48639f317",
+    "same_as": "nchm-extension-2",
+    "note": "Uploaded on 30 March but still dated 25 March. The dates in it are the same."
+  },
+  {
+    "id": "cuet-ug-apply",
+    "exam": "cuet-ug-2026",
+    "title": "Applications open for CUET (UG) 2026",
+    "issued": "2026-01-03",
+    "uploaded": "2026-01-03",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260103150633.pdf",
+    "sha256": "e557e5e871a55fe90ab7d5e6c55e14ba92279fccf064b71eefda851725dd823d"
+  },
+  {
+    "id": "cuet-ug-extension",
+    "exam": "cuet-ug-2026",
+    "title": "Last date to apply extended",
+    "issued": "2026-01-30",
+    "uploaded": "2026-01-30",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260130182928.pdf",
+    "sha256": "f277f2ba52235606b1e4942dd6632ec86a1984adcdf730f1dc60947d395e8a09"
+  },
+  {
+    "id": "cuet-ug-admit-card",
+    "exam": "cuet-ug-2026",
+    "title": "Admit cards released",
+    "issued": "2026-05-05",
+    "uploaded": "2026-05-05",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260505150644.pdf",
+    "sha256": "4595541d90d288534145da3d37a0b2bc29de4add6bc6d7383ffde9e684e4d862"
+  },
+  {
+    "id": "cuet-ug-city-choice",
+    "exam": "cuet-ug-2026",
+    "title": "Option to change exam state, city, date or shift",
+    "issued": "2026-05-05",
+    "uploaded": "2026-05-06",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260506015953.pdf",
+    "sha256": "fa64abaee17343ac827e7d565dc63dce4e8d6608a0a1991bbc320f5cfeb328ed"
+  },
+  {
+    "id": "cuet-ug-city-choice-limited",
+    "exam": "cuet-ug-2026",
+    "title": "Option limited to exam state and city",
+    "issued": "2026-05-06",
+    "uploaded": "2026-05-06",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260506224834.pdf",
+    "sha256": "cde3a43aab23a7becc6f727921c54175529f631dc09cf4dc63b0313f844d76eb",
+    "note": "Its title says it supersedes the older notice, but part of the older notice still applies."
+  },
+  {
+    "id": "cuet-ug-postponed",
+    "exam": "cuet-ug-2026",
+    "title": "Exams on 28 May postponed",
+    "issued": "2026-05-24",
+    "uploaded": "2026-05-24",
+    "scanned": false,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260524180310.pdf",
+    "sha256": "4c3e4940ef962e9af1c326b9e2803608f476c1bc737a86f139ee3f90a2d1e406",
+    "note": "Continues 'the notice dated 05 May 2026', but two CUET (UG) notices have that date."
+  },
+  {
+    "id": "cuet-ug-rescheduled",
+    "exam": "cuet-ug-2026",
+    "title": "New dates for the postponed exams",
+    "issued": "2026-05-27",
+    "uploaded": "2026-05-27",
+    "scanned": true,
+    "url": "https://nta.ac.in/Download/Notice/Notice_20260527195858.pdf",
+    "sha256": "36b4a1468e69e84c20c46d743dbb8253375ce33fbc25baed644779c9fe9f5d8f"
+  }
+]
